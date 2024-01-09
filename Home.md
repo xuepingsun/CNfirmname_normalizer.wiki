@@ -34,8 +34,12 @@ This [article](https://cdc.tencent.com/2020/08/30/%E5%A6%82%E4%BD%95%E6%9C%89%E6
      - I: Industry
      - O: organization suffix 
 ## Step 2: reformat the firm's name as RX|XI|XO 
-## Step 3: matching based on reformated name using ```fuzzy```
-    score=0.7*matching_firmkeyword_score+0.2*matching_region_score+0.1*matching_industry_score
+
+## Step 3: matching based on reformated name
+
+
+ _alternative:using ```fuzzy```_
+    ```score=0.7*matching_firmkeyword_score+0.2*matching_region_score+0.1*matching_industry_score```
 
 
 
